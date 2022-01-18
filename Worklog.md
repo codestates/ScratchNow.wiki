@@ -68,7 +68,7 @@ Back-End
 <summary>이상석</summary>
 <ul>
 <li>GitHub ID: leesangsuk-cloud</li>
-<li>Position:</li>
+<li>Position: Back-End</li>
 <li>
 Stack:
 </li>
