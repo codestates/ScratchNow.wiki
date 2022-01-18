@@ -87,7 +87,7 @@
 ```
 [issue 분류] title_yymmdd 
 ```
-* 템플릿 규칙 (Issue Card 템플릿 생성해 놓은 것 사용)
+* 템플릿 규칙 (Issues 탭에 New issue 작성 시 생성해 놓은 Issue Card 템플릿 사용)
 ```
 ### Issue 타입(하나 이상의 Issue 타입을 선택해주세요)
 -[] 기능 추가
