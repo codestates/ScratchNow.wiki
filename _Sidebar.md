@@ -5,6 +5,6 @@
 ### Software Requirements
   - [Requirements](https://github.com/codestates/crayondiary/wiki/Requirements)
   - [Wireframe](https://github.com/codestates/crayondiary/wiki/Wireframe)
-  - [Flow Chart]
+  - [Flow Chart](https://github.com/codestates/crayondiary/wiki/Flow Chart)
   - [DB Schema]
   - [API Documents]
