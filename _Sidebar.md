@@ -4,7 +4,7 @@
   - [Team Rules](https://github.com/codestates/crayondiary/wiki/Team-Rules)
 ### Software Requirements
   - [Requirements](https://github.com/codestates/crayondiary/wiki/Requirements)
-  - [Wireframe]
+  - [Wireframe](https://github.com/codestates/crayondiary/wiki/Wireframe)
   - [Flow Chart]
   - [DB Schema]
   - [API Documents]
