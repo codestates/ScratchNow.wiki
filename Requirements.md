@@ -1,6 +1,9 @@
 ## Bare Minimum
 ### Front-End
-
+* Main page
+* Modal  
+  [x] 
+* 
 ### Back-End
 
 ## Advanced
