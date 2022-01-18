@@ -85,9 +85,9 @@
 ### Issue Template
 * 제목
 ```
-[title] / body
+[issue 분류] title_yymmdd 
 ```
-* 템플릿 규칙
+* 템플릿 규칙 (Issue Card 템플릿 생성해 놓은 것 사용)
 ```
 ### Issue 타입(하나 이상의 Issue 타입을 선택해주세요)
 -[] 기능 추가
