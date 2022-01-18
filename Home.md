@@ -1,5 +1,5 @@
 # **Crayon Diary**
-#### 코딩에 중독된 Team CodeCaine의 First Project "Crayon Diary" Wiki입니다.
+코딩에 중독된 Team CodeCaine의 First Project "Crayon Diary" Wiki입니다.
 
 (추후 배포 링크 & 이미지 또는 로고 삽입)
 
