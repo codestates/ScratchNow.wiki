@@ -1,5 +1,5 @@
 - [Project Summary](https://github.com/codestates/crayondiary/wiki)
 - About us
- - Member's Worklog
- - Team Rule
+  - Member's Worklog
+  - Team Rule
 - Software Requirements
