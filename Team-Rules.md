@@ -85,7 +85,7 @@
 ### Issue Template
 * 제목
 ```
-[issue 분류] title_yymmdd 
+[issue 분류] title_yymmdd + Label
 ```
 * 템플릿 규칙 (Issues 탭에 New issue 작성 시 생성해 놓은 Issue Card 템플릿 사용)
 ```
