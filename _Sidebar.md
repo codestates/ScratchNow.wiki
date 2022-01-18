@@ -1,3 +1,3 @@
-- Project Summary https://github.com/codestates/crayondiary/wiki/Project-Summary
+- Project Summary
 - About us
 - Software Requirements
