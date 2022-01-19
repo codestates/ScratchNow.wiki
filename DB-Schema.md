@@ -1,0 +1,1 @@
+<img width="850" src="https://cdn.discordapp.com/attachments/931453569645813823/933248200444379136/crayon_diary_diagram.png">
