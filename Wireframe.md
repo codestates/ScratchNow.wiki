@@ -1,6 +1,9 @@
-### 메인페이지
+### 메인페이지(footer 포함)
 
 <img width="600" alt="스크린샷 2022-01-19 오전 6 33 44" src="https://user-images.githubusercontent.com/83867397/150022749-8adebc1c-b7d2-443f-a944-eab821ce2a14.png">
+
+### 모든 페이지 공동 footer
+<img width="600" alt="스크린샷 2022-01-19 오전 6 36 47" src="https://user-images.githubusercontent.com/83867397/150022970-f6f84587-8cb2-4008-a3a4-000a331361ab.png">
 
 ### 모달
 * 로그인
@@ -35,7 +38,3 @@
 ### 게시물 보기 (타 유저 게시물)
 
 <img width="600" alt="스크린샷 2022-01-19 오전 6 36 33" src="https://user-images.githubusercontent.com/83867397/150022963-90e1a1d4-0772-4e77-92c6-2b3206e357c4.png">
-
-### footer
-
-<img width="600" alt="스크린샷 2022-01-19 오전 6 36 47" src="https://user-images.githubusercontent.com/83867397/150022970-f6f84587-8cb2-4008-a3a4-000a331361ab.png">
