@@ -5,7 +5,7 @@
 <li>GitHub ID: alsrlqor</li>
 <li>Position: Back-End</li>
 <li>
-Stack: Node.js, MySQL, Sequalize, Axios, JWT, AWS
+Stack: Node.js, JS, MySQL, Sequalize, Axios, JWT, AWS
 </li>
 <li>
 Contributions
@@ -53,7 +53,7 @@ Contributions
 <li>GitHub ID: sunwoong3</li>
 <li>Position: Front-End</li>
 <li>
-Stack:
+Stack: HTML, CSS, JS, Styled-Component, React, React-Router, Redux, Axios
 </li>
 <li>
 Contributions
