@@ -3,31 +3,14 @@
 <summary>백민기(팀장)</summary>
 <ul>
 <li>GitHub ID: alsrlqor</li>
-<li>Position:</li>
+<li>Position: Back-End</li>
 <li>
-Stack:
+Stack: Node.js, MySQL, Sequalize, Axios, JWT, AWS
 </li>
 <li>
 Contributions
 <ul>
-<li>
-Base
-<ul>
 <li></li>
-</ul>
-</li>
-<li>
-Front-End
-<ul>
-<li></li>
-</ul>
-</li>
-<li>
-Back-End
-<ul>
-<li></li>
-</ul>
-</li>
 </ul>
 </li>
 </ul>
@@ -36,31 +19,14 @@ Back-End
 <summary>김제완</summary>
 <ul>
 <li>GitHub ID: Jaekomplett</li>
-<li>Position:</li>
+<li>Position: Front-End</li>
 <li>
-Stack:
+Stack: HTML, CSS, JS, Styled-Component, React, React-Router, Redux, Axios
 </li>
 <li>
 Contributions
 <ul>
-<li>
-Base
-<ul>
 <li></li>
-</ul>
-</li>
-<li>
-Front-End
-<ul>
-<li></li>
-</ul>
-</li>
-<li>
-Back-End
-<ul>
-<li></li>
-</ul>
-</li>
 </ul>
 </li>
 </ul>
@@ -71,29 +37,12 @@ Back-End
 <li>GitHub ID: leesangsuk-cloud</li>
 <li>Position: Back-End</li>
 <li>
-Stack:
+Stack: Express, JWT, Sequalize, MySql, Node.js
 </li>
 <li>
 Contributions
 <ul>
-<li>
-Base
-<ul>
 <li></li>
-</ul>
-</li>
-<li>
-Front-End
-<ul>
-<li></li>
-</ul>
-</li>
-<li>
-Back-End
-<ul>
-<li></li>
-</ul>
-</li>
 </ul>
 </li>
 </ul>
@@ -102,31 +51,14 @@ Back-End
 <summary>정선우</summary>
 <ul>
 <li>GitHub ID: sunwoong3</li>
-<li>Position:</li>
+<li>Position: Front-End</li>
 <li>
 Stack:
 </li>
 <li>
 Contributions
 <ul>
-<li>
-Base
-<ul>
 <li></li>
-</ul>
-</li>
-<li>
-Front-End
-<ul>
-<li></li>
-</ul>
-</li>
-<li>
-Back-End
-<ul>
-<li></li>
-</ul>
-</li>
 </ul>
 </li>
 </ul>
