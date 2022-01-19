@@ -6,5 +6,5 @@
   - [Requirements](https://github.com/codestates/crayondiary/wiki/Requirements)
   - [Wireframe](https://github.com/codestates/crayondiary/wiki/Wireframe)
   - [Flow Chart](https://github.com/codestates/crayondiary/wiki/Flow-Chart)
-  - [DB Schema]
+  - [DB Schema](https://github.com/codestates/crayondiary/wiki/DB-Schema)
   - [API Documents]
