@@ -1,4 +1,4 @@
-### Team CodeCaine: 코딩에 중독된 사람들
+### Team CodeCaine: 코딩에 중독된 사람들;
 <details>
 <summary>백민기(팀장)</summary>
 <ul>
