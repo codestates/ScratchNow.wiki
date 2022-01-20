@@ -5,7 +5,7 @@
 <li>GitHub ID: alsrlqor</li>
 <li>Position: Back-End</li>
 <li>
-Stack: Node.js, JS, MySQL, Sequalize, Axios, JWT, AWS
+Stack: Node.js, JS, MySQL, Sequelize, Axios, JWT, AWS
 </li>
 <li>
 Contributions
@@ -37,7 +37,7 @@ Contributions
 <li>GitHub ID: leesangsuk-cloud</li>
 <li>Position: Back-End</li>
 <li>
-Stack: Express, JWT, Sequalize, MySql, Node.js
+Stack: Express, JWT, Sequelize, MySql, Node.js
 </li>
 <li>
 Contributions
