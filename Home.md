@@ -20,5 +20,13 @@ Crayon Diary는 그림일기 형식으로 나의 하루를 기록하는 웹 서�
 
 Get Your Crayon!
 
+## Team Members
+|Name|Github|Position|
+|:-:|:-:|:-:|
+|김제완|[Jaekomplett](https://github.com/Jaekomplett)|Front-End|
+|백민기|[alsrlqor](https://github.com/alsrlqor)|Back-End|
+|이상석|[leesangsuk-cloud](https://github.com/leesangsuk-cloud)|Back-End|
+|정선우|[sunwoong3](https://github.com/sunwoong3)|Front-End|
+
 ## System Architecture
-<img width="700" src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/7c046f8a-3363-4c5a-917c-be87122e218f/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2022-01-20_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_12.56.18.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220119%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220119T155632Z&X-Amz-Expires=86400&X-Amz-Signature=cfe384be7317c605488c654c5b2238a90885c85e24e287fadd62888c537fdc88&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22%25E1%2584%2589%25E1%2585%25B3%25E1%2584%258F%25E1%2585%25B3%25E1%2584%2585%25E1%2585%25B5%25E1%2586%25AB%25E1%2584%2589%25E1%2585%25A3%25E1%2586%25BA%25202022-01-20%2520%25E1%2584%258B%25E1%2585%25A9%25E1%2584%258C%25E1%2585%25A5%25E1%2586%25AB%252012.56.18.png%22&x-id=GetObject">
+<img width="600" src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/7c046f8a-3363-4c5a-917c-be87122e218f/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2022-01-20_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_12.56.18.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220119%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220119T155632Z&X-Amz-Expires=86400&X-Amz-Signature=cfe384be7317c605488c654c5b2238a90885c85e24e287fadd62888c537fdc88&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22%25E1%2584%2589%25E1%2585%25B3%25E1%2584%258F%25E1%2585%25B3%25E1%2584%2585%25E1%2585%25B5%25E1%2586%25AB%25E1%2584%2589%25E1%2585%25A3%25E1%2586%25BA%25202022-01-20%2520%25E1%2584%258B%25E1%2585%25A9%25E1%2584%258C%25E1%2585%25A5%25E1%2586%25AB%252012.56.18.png%22&x-id=GetObject">
