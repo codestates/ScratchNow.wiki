@@ -20,7 +20,7 @@ Crayon Diary는 그림일기 형식으로 나의 하루를 기록하는 웹 서�
 
 Get Your Crayon!
 
-## Feature
+## Features
 * 
 * 
 * 
