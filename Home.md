@@ -20,11 +20,17 @@ Crayon Diary는 그림일기 형식으로 나의 하루를 기록하는 웹 서�
 
 Get Your Crayon!
 
+## Feature
+* 
+* 
+* 
+
 ## Team Members
+⏩ [Member's Worklog](https://github.com/codestates/crayondiary/wiki/Worklog)
 |Name|Github|Position|
 |:-:|:-:|:-:|
 |김제완|[Jaekomplett](https://github.com/Jaekomplett)|Front-End|
-|백민기|[alsrlqor](https://github.com/alsrlqor)|Back-End|
+|백민기(팀장)|[alsrlqor](https://github.com/alsrlqor)|Back-End|
 |이상석|[leesangsuk-cloud](https://github.com/leesangsuk-cloud)|Back-End|
 |정선우|[sunwoong3](https://github.com/sunwoong3)|Front-End|
 
