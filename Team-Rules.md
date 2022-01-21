@@ -105,16 +105,6 @@
 * 제목은 명령어로 작성한다.
 * 본문은 50자마다 줄을 바꾼다.
 * 본문은 어떻게 변경했는지보다 무엇을, 왜 변경했는지에 초점을 맞춘다.
-### Issue Template
-* 제목
-```
-[issue 분류] title_yymmdd + Label
-```
-* 본문 양식은 Issues 탭에 New issue 작성 시 이슈 타입에 따라 생성해 놓은 템플릿 선택해서 사용
-  * Task
-  * Dev Log
-  * Error Handling Log
-  * KPT
 
 ### Branch 이름
 |종류|사용 패턴|특징|
@@ -141,3 +131,14 @@ ex) 로그인 시, 구글 소셜 로그인 기능을 추가했습니다.
 ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 동작해야 합니다.    
     결과물에 대한 스크린샷, GIF, 혹은 라이브 데모가 가능하도록 샘플API를 첨부할 수도 있습니다.
 ```
+
+### Issue Template
+* 제목
+```
+[issue 분류] title_yymmdd + Label
+```
+* 본문 양식은 Issues 탭에 New issue 작성 시 이슈 타입에 따라 생성해 놓은 템플릿 선택해서 사용
+  * Task
+  * Dev Log
+  * Error Handling Log
+  * KPT
