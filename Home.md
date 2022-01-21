@@ -1,9 +1,9 @@
 # **Crayon Diary**
-코딩에 중독된 Team CodeCaine의 First Project "Crayon Diary" Wiki입니다.
+코딩에 중독된 Team CodeCaine의 First Project, "Crayon Diary" Wiki입니다.
 
 (추후 배포 링크 삽입)
 
-<img width="600" height="550" src="https://cdn.discordapp.com/attachments/931453569645813823/933082677966422016/My_project.png">   
+<img width="600" src="https://cdn.discordapp.com/attachments/931453569645813823/933901074522325022/My_project.png">   
 
 ## About
 마지막으로 크레용을 잡아본 적이 언제인가요?
