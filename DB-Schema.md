@@ -1,1 +1,3 @@
-<img width="850" src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/b093656b-a42b-4020-ae35-917a59a535ec/crayon_diary_diagram.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220119%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220119T144316Z&X-Amz-Expires=86400&X-Amz-Signature=dc81e895db5ff200c40c59c1b45b615ab033a8f2fcc62418721df56bfddc95eb&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22crayon%2520diary%2520diagram.png%22&x-id=GetObject">
+### [DB Diagram Link](https://dbdiagram.io/d/61e55f2550665b3304394259)
+
+<img width="850" src="https://cdn.discordapp.com/attachments/931453569645813823/933909577047633990/crayon_diary_diagram_1.png">
