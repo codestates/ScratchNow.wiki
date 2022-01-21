@@ -64,9 +64,31 @@
 {  "parser": "babel-eslint",  "parserOptions": {    "ecmaVersion": 6,    "sourceType": "module",    "ecmaFeatures": {      "jsx": true    }  },  "plugins": ["react", "import", "node", "promise", "standard", "react-hooks"],  "settings": {    "react": {      "createClass": "createReactClass",      "pragma": "React",      "version": "detect"    }  },  "env": {    "browser": true,    "node": true,  },  "extends": [    "eslint:recommended",    "plugin:react/recommended",  "plugin:prettier/recommended"],  "rules": {    "react-hooks/rules-of-hooks": "error",    "react-hooks/exhaustive-deps": "warn",    "no-console": "error"  }}
 ```
 ### Ver 관리
-* Node.js & npm 버전
-  * Node.js: v16.13.2
-  * npm: v8.3.1
+* Node.js & npm ver
+  * Node.js: 16.13.2
+  * npm: 8.3.1
+* Front dependencies & devdependencies ver
+  * axios: 0.25.0
+  * react: 17.0.2
+  * react-dom: 17.0.2
+  * react-router-dom: 6.2.1
+  * react-redux: 7.2.6
+  * styled-components: 5.3.3
+  * nodemon: 2.0.15
+* Back dependencies & devdependencies ver
+  * axios: 0.25.0
+  * cookie-parser: ~1.4.4
+  * cors: 2.8.5
+  * dotenv: 14.2.0
+  * express: ~4.16.1
+  * express-session: 1.17.2
+  * jsonwebtoken: 8.5.1
+  * mysql: 2.18.1
+  * mysql2: 2.3.3
+  * sequelize: 6.13.0
+  * sequelize-cli: 6.4.1
+  * nodemon: 2.0.15
+
 ### 작업 파일명(components, styled-component 등) & 생성자명
 * Pascal Case 사용
 * 이외의 폴더는 Camel Case 사용
@@ -88,30 +110,12 @@
 ```
 [issue 분류] title_yymmdd + Label
 ```
-* 템플릿 규칙 (Issues 탭에 New issue 작성 시 생성해 놓은 Issue Card 템플릿 사용)
-```
-### Issue 타입(하나 이상의 Issue 타입을 선택해주세요)
--[] 기능 추가
--[] 기능 삭제
--[] 버그 수정
--[] 의존성, 환경 변수, 빌드 관련 코드 업데이트
+* 본문 양식은 Issues 탭에 New issue 작성 시 이슈 타입에 따라 생성해 놓은 템플릿 선택해서 사용
+  * Task
+  * Dev Log
+  * Error Handling Log
+  * KPT
 
-### 상세 내용
-ex) Github 소셜 로그인 기능이 필요합니다.
-
-### 예상 소요 시간
--[] `0.5h`
--[] `1h`
--[] `1.5h`
--[] `2h`
--[] `2.5h`
--[] `3h`
-
-### 라벨
-- 예상 소요 시간: `E: 1h`
-- 그룹: `client`, `server`
-- 긴급도: `High`, `Middle`, `Low`
-```
 ### Branch 이름
 |종류|사용 패턴|특징|
 |:-:|:-:|:-:|
