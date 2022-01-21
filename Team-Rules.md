@@ -135,7 +135,7 @@ ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 
 ### Issue Template
 * 제목
 ```
-[issue 분류] title_yymmdd + Label
+[issue type] title_yymmdd + Label
 ```
 * 본문 양식은 Issues 탭에 New issue 작성 시 이슈 타입에 따라 생성해 놓은 템플릿 선택해서 사용
   * Task
