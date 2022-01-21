@@ -28,7 +28,7 @@ Crayon Diary는 그림일기 형식으로 나의 하루를 기록하는 웹 서�
 
 
 ## Team Members
-⏩ [Member's Worklog 바로가기](https://github.com/codestates/crayondiary/wiki/Worklog)
+⏩ [ Member's Worklog 바로가기](https://github.com/codestates/crayondiary/wiki/Worklog)
 |Name|Github|Position|
 |:-:|:-:|:-:|
 |김제완|[Jaekomplett](https://github.com/Jaekomplett)|Front-End|
