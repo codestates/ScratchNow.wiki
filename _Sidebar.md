@@ -7,5 +7,5 @@
   - [System Architecture](https://github.com/codestates/crayondiary/wiki/System-Architecture)
   - [Wireframe](https://github.com/codestates/crayondiary/wiki/Wireframe)
   - [Flow Chart](https://github.com/codestates/crayondiary/wiki/Flow-Chart)
-  - [DB Schema](https://github.com/codestates/crayondiary/wiki/DB-Schema)
-  - [API Document](https://undefined-133.gitbook.io/codecaine/)
+  - [DB Schema_수정 예정](https://github.com/codestates/crayondiary/wiki/DB-Schema)
+  - [API Document_수정 예정](https://undefined-133.gitbook.io/codecaine/)
