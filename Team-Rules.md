@@ -112,7 +112,7 @@
 |:-:|:-:|:-:|
 |main|main|배포 브랜치(production)|
 |dev|dev|production 전 기본 개발 브랜치|
-|feature|feature/c(클라이언트),s(서버),d(DB)-기능명|dev에 병합(PR)|
+|feature|feature-c(클라이언트),s(서버),d(DB)-기능명|dev에 병합(PR)|
 |hotfix|hotfix/issue No.|main에 병합|
 ### PR 형식
 ```
