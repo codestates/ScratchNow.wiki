@@ -8,4 +8,4 @@
   - [Wireframe](https://github.com/codestates/crayondiary/wiki/Wireframe)
   - [Flow Chart](https://github.com/codestates/crayondiary/wiki/Flow-Chart)
   - [DB Schema](https://dbdiagram.io/d/61e55f2550665b3304394259)
-  - [API Document_수정 예정](https://undefined-133.gitbook.io/codecaine/)
+  - [API Document](https://undefined-133.gitbook.io/codecaine/)
