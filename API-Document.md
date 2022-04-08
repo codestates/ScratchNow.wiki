@@ -1,1 +1,1 @@
-### [API Document of Crayon Diary](https://undefined-133.gitbook.io/codecaine/)
+### [API Document of Crayon Diary]()
