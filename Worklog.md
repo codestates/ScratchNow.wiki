@@ -1,59 +1,11 @@
-### Team CodeCaine: 코딩에 중독된 사람들;
+## Team members
 <details>
-<summary>백민기(팀장)</summary>
+<summary>백민기</summary>
 <ul>
-<li>GitHub ID: alsrlqor</li>
+<li>GitHub ID: alsrlqor1007</li>
 <li>Position: Back-End</li>
 <li>
-Stack: Node.js, JS, MySQL, Sequelize, Axios, JWT, AWS
-</li>
-<li>
-Contributions
-<ul>
-<li></li>
-</ul>
-</li>
-</ul>
-</details>
-<details>
-<summary>김제완</summary>
-<ul>
-<li>GitHub ID: Jaekomplett</li>
-<li>Position: Front-End</li>
-<li>
-Stack: HTML, CSS, JS, Styled-Component, React, React-Router, Redux, Axios
-</li>
-<li>
-Contributions
-<ul>
-<li></li>
-</ul>
-</li>
-</ul>
-</details>
-<details>
-<summary>이상석</summary>
-<ul>
-<li>GitHub ID: leesangsuk-cloud</li>
-<li>Position: Back-End</li>
-<li>
-Stack: Express, JWT, Sequelize, MySql, Node.js
-</li>
-<li>
-Contributions
-<ul>
-<li></li>
-</ul>
-</li>
-</ul>
-</details>
-<details>
-<summary>정선우</summary>
-<ul>
-<li>GitHub ID: sunwoong3</li>
-<li>Position: Front-End</li>
-<li>
-Stack: HTML, CSS, JS, Styled-Component, React, React-Router, Redux, Axios
+Stack: Node.js, Sequelize, MySQL, Axios, JWT, AWS
 </li>
 <li>
 Contributions
