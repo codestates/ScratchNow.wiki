@@ -1,11 +1,9 @@
 ### [Project Summary]()
-### About Team CodeCaine
-  - [Team Members]()
-  - [Team Rules]()
+  - [Team Members & Worklog](https://github.com/codestates/ScratchNow/wiki/Worklog)
+  - [Team Rules](https://github.com/codestates/ScratchNow/wiki/Team-Rules)
 ### Software Requirements
-  - [Requirements]()
+  - [Requirements](https://github.com/codestates/ScratchNow/wiki/Requirements)
   - [System Architecture]()
   - [Wireframe]()
-  - [Flow Chart]()
   - [DB Schema]()
   - [API Document]()
