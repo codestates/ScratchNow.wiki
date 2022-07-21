@@ -6,8 +6,7 @@
 
 ## About
 
-
-그럼 Get Your Crayon!   
+ 
 
 ## Features
 * 
