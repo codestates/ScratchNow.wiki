@@ -2,7 +2,7 @@
 <ul>
 <li>Position: Back End</li>
 <li>
-Stack: Node.js, Express, Sequelize, GraphQL, Apollo-Server, MySQL, Axios, JWT, AWS
+Stack: Node.js, Express, Sequelize, MySQL, Docker, AWS
 </li>
 <li>
 Contributions
