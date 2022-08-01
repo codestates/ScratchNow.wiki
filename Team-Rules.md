@@ -57,6 +57,8 @@
   * sequelize:
   * sequelize-cli:
   * nodemon:
+  * docker:
+  * docker-compose
 
 ### 작업 파일명(components, styled-component 등) & 생성자명
 * Pascal Case 사용
