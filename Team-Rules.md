@@ -1,15 +1,36 @@
 ## Work Rules
 ### Lint 규칙
-  * VScode 설정
-    * VSC Settings ⇒ Format on save ⇒ check true
-    * VSC Settings ⇒ Tab size ⇒ 2
   * .prettierrc
 ```
 { "singleQuote": true, "printWidth": 200 }
 ```
   * .eslint
 ```
-{  "parser": "babel-eslint",  "parserOptions": {    "ecmaVersion": 6,    "sourceType": "module",    "ecmaFeatures": {      "jsx": true    }  },  "plugins": ["react", "import", "node", "promise", "standard", "react-hooks"],  "settings": {    "react": {      "createClass": "createReactClass",      "pragma": "React",      "version": "detect"    }  },  "env": {    "browser": true,    "node": true,  },  "extends": [    "eslint:recommended",    "plugin:react/recommended",  "plugin:prettier/recommended"],  "rules": {    "react-hooks/rules-of-hooks": "error",    "react-hooks/exhaustive-deps": "warn",    "no-console": "error"  }}
+{
+  "parser": "babel-eslint", 
+  "parserOptions": {
+    "ecmaVersion": 6,
+    "sourceType": "module",
+    "ecmaFeatures": {
+      "jsx": true
+    }  },
+  "plugins": ["react", "import", "node", "promise", "standard", "react-hooks"],
+  "settings": {
+    "react": {
+      "createClass": "createReactClass",
+      "pragma": "React",
+      "version": "detect"
+    }  },
+  "env": {
+    "browser": true,
+    "node": true,
+  },
+  "extends": ["eslint:recommended",    "plugin:react/recommended",  "plugin:prettier/recommended"],
+  "rules": {
+    "react-hooks/rules-of-hooks": "error",
+    "react-hooks/exhaustive-deps": "warn",
+    "no-console": "error"
+  }}
 ```
 ### Ver 관리
 * Node.js & npm ver
