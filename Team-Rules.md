@@ -59,7 +59,7 @@
 |:-:|:-:|:-:|
 |main|main|배포 브랜치(production)|
 |dev|dev|production 전 기본 개발 브랜치|
-|feature|feature/c(클라이언트),s(서버),d(DB)-작업요약|dev에 병합(PR)|
+|feature|feature/issue-No.-작업요약|dev에 병합(PR)|
 |hotfix|hotfix/issue No.|main에 병합|
 ### PR 형식
 ```
@@ -79,14 +79,3 @@ ex) 로그인 시, 구글 소셜 로그인 기능을 추가했습니다.
 ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 동작해야 합니다.    
     결과물에 대한 스크린샷, GIF, 혹은 라이브 데모가 가능하도록 샘플API를 첨부할 수도 있습니다.
 ```
-
-### Issue Template
-* 제목
-```
-[issue type] title + Label
-```
-* 본문 양식은 Issues 탭에 New issue 작성 시 이슈 타입에 따라 생성해 놓은 템플릿 선택해서 사용
-  * Task
-  * Dev Log
-  * Error Handling Log
-  * KPT
