@@ -4,5 +4,5 @@
 ### Software Requirements
   - [Requirements](https://github.com/codestates/ScratchNow/wiki/Requirements)
   - [Wireframe]()
-  - [DB Schema]()
+  - [DB Schema](https://github.com/codestates/ScratchNow/wiki/DB-Schema)
   - [API Document]()
