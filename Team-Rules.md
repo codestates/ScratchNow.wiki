@@ -2,63 +2,49 @@
 ### Lint 규칙
   * .prettierrc
 ```
-{ "singleQuote": true, "printWidth": 200 }
+{
+  "singleQuote": true,
+  "trailingComma": "all"
+}
 ```
   * .eslint
 ```
-{
-  "parser": "babel-eslint", 
-  "parserOptions": {
-    "ecmaVersion": 6,
-    "sourceType": "module",
-    "ecmaFeatures": {
-      "jsx": true
-    }  },
-  "plugins": ["react", "import", "node", "promise", "standard", "react-hooks"],
-  "settings": {
-    "react": {
-      "createClass": "createReactClass",
-      "pragma": "React",
-      "version": "detect"
-    }  },
-  "env": {
-    "browser": true,
-    "node": true,
-  },
-  "extends": ["eslint:recommended",    "plugin:react/recommended",  "plugin:prettier/recommended"],
-  "rules": {
-    "react-hooks/rules-of-hooks": "error",
-    "react-hooks/exhaustive-deps": "warn",
-    "no-console": "error"
-  }}
+module.exports = {
+    parser: '@typescript-eslint/parser',
+    parserOptions: {
+        project: 'tsconfig.json',
+        tsconfigRootDir : __dirname,
+        sourceType: 'module',
+    },
+    plugins: ['@typescript-eslint/eslint-plugin'],
+    extends: [
+        'plugin:@typescript-eslint/recommended',
+        'plugin:prettier/recommended',
+    ],
+    root: true,
+    env: {
+        node: true,
+        jest: true,
+    },
+    ignorePatterns: ['.eslintrc.js'],
+    rules: {
+        '@typescript-eslint/interface-name-prefix': 'off',
+        '@typescript-eslint/explicit-function-return-type': 'off',
+        '@typescript-eslint/explicit-module-boundary-types': 'off',
+        '@typescript-eslint/no-explicit-any': 'off',
+    },
+};
 ```
 ### Ver 관리
 * Node.js & npm ver
-  * Node.js: 16.16.0(lts)
+  * Node.js: 16.17.0(lts)
   * npm: 8.15.1
 * Front dependencies & devdependencies ver
-  * axios: 
-  * react: 
-  * react-dom: 
-  * react-router-dom: 
-  * react-redux: 
-  * styled-components: 
-  * nodemon: 
+  
 * Back dependencies & devdependencies ver
-  * axios: 
-  * cookie-parser: 
-  * cors: 
-  * dotenv: 
   * express: 
-  * express-session: 
-  * jsonwebtoken: 
-  * mysql:
-  * mysql2:
-  * sequelize:
-  * sequelize-cli:
-  * nodemon:
   * docker:
-  * docker-compose
+  * docker-compose:
 
 ### 작업 파일명(components, styled-component 등) & 생성자명
 * Pascal Case 사용
